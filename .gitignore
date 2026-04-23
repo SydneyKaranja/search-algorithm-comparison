@@ -1,0 +1,30 @@
+# Code::Blocks files
+*.cbp
+*.depend
+*.layout
+bin/
+obj/
+Debug/
+Release/
+
+# Windows files
+*.exe
+*.exe.manifest
+*.ilk
+*.pdb
+*.suo
+*.user
+*.userprefs
+*.sdf
+*.opensdf
+*.VC.db
+
+# Compiled output
+*.o
+*.obj
+*.out
+
+# Backup files
+*.bak
+*.swp
+*~
