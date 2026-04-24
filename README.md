@@ -1,98 +1,46 @@
-\# Search Algorithm Comparison Tool
+Search Algorithm Comparison Tool
+
+ICS2105 Data Structures and Algorithms Project
+
+Done by: 
+- Sydney Karanja - SCT221-0212/2024
 
 
+Problem Statement
+This program compares the performance of four different search algorithms on a large dataset to demonstrate their time complexity differences.
 
-\## ICS2105 Data Structures and Algorithms Project
+Algorithms Implemented
+| Algorithm | Time Complexity | Implementation |
+|-----------|----------------|----------------|
+| Linear Search | O(n) | Sequential traversal |
+| Binary Search | O(log n) | Divide and conquer (requires sorted data) |
+| Hashing | O(1) average | Unordered_map (hash table) |
+| Binary Search Tree (BST) | O(log n) average | Tree-based search with iterators |
 
+Dataset
+- Size: 200,000 elements (1 to 200,000)
+- Target: Last element (199,999) - worst case for linear search
+- Type: Sorted integers
 
+Testing Methodology
+To get accurate measurements:
+- Linear Search: 5,000 iterations (slower algorithm)
+- Binary Search/Hashing/BST: 500,000 iterations (faster algorithms)
+- Timer: C++ clock() function (microsecond resolution)
 
-\### Group Members
+Results
+| Algorithm | Average Time | Relative Speed |
+|-----------|-------------|----------------|
+| Linear Search | ~1001.6 microseconds | Slowest (baseline) |
+| Binary Search | ~0.045 microseconds | ~22,000x faster |
+| Hashing | ~0.012 microseconds | ~83,000x faster |
+| BST Search | ~0.089 microseconds | ~11,000x faster |
 
-\- \[Your Name] - \[Registration Number]
+Winner: Hashing (O(1) average-case lookup)
 
-\- \[Group Member 2] - \[Registration Number]
-
-\- \[Group Member 3] - \[Registration Number]
-
-\- \[Group Member 4] - \[Registration Number]
-
-
-
-\### Problem Statement
-
-This program compares the performance of four different search algorithms:
-
-1\. \*\*Linear Search\*\* - O(n) time complexity
-
-2\. \*\*Binary Search\*\* - O(log n) time complexity
-
-3\. \*\*Hashing\*\* - O(1) average time complexity
-
-4\. \*\*Binary Search Tree (BST)\*\* - O(log n) average time complexity
-
-
-
-\### Dataset
-
-\- Size: 200,000 elements (1 to 200,000)
-
-\- Target: Last element (199,999) for worst-case scenario
-
-
-
-\### Methodology
-
-\- Linear Search: 5,000 iterations (slower algorithm)
-
-\- Binary Search, Hashing, BST: 500,000 iterations (faster algorithms)
-
-\- Timing measured using C++ clock() function
-
-
-
-\### Results Summary
-
-| Algorithm | Average Time (microseconds) |
-
-|-----------|----------------------------|
-
-| Linear Search | \~1001.600 |
-
-| Binary Search | \~0.045 |
-
-| Hashing | \~0.012 |
-
-| BST Search | \~0.089 |
-
-
-
-\*\*Fastest: Hashing\*\*
-
-
-
-\### How to Run
-
-1\. Open in Code::Blocks
-
-2\. Ensure C++11 standard is enabled
-
-3\. Build and run (F9)
-
-4\. Choose option 5 to compare all algorithms
-
-
-
-\### Git Workflow Used
-
-\- Initial commit with working code
-
-\- Feature branches for each algorithm
-
-\- Merged to main after testing
-
-
-
-\### Repository Link
-
-\[https://github.com/SydneyKaranja/search-algorithm-comparison.git]
-
+How to Run
+1. Open `main.cpp` in Code::Blocks
+2. Ensure C++11 standard is enabled: `Settings → Compiler → Compiler Flags → Check "Have g++ follow C++11"`
+3. Build: Press `Ctrl+F9` or Build menu
+4. Run: Press `Ctrl+F10` or Run menu
+5. Select option **5** to compare all algorithms
